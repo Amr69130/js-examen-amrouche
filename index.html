@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+  </head>
+  <body>
+    <div class="text-green-500 dark:text-gray-400" id="app"></div>
+
+    <!-- JE CREE UNE DIV #ANIMAL -->
+    <div id="animals">
+      <!-- je me fait un exemple de structure à reprendre dans mon fichier main.js à mettre entre `` -->
+
+      <!-- <h2 class="text-xl font-bold"> ICI NOM DE L'ANIMAL</h2>
+                          <p class="italic"> ICI LA CATEGORIE </p>
+                          <p> ICI UNE COURTE DESCRIPTION </p>
+                          <img src="ICI LE LIEN DE L'IMAGE" /> -->
+
+      <!-- je me fait un exemple de structure à reprendre dans mon fichier main.js à mettre entre `` -->
+    </div>
+
+    <!-- JE CREE UN BOUTON POUR FILTRER LES ANIMAUX SELON LEUR CATEGORIE -->
+    <h2>FILTRES</h2>
+    <select id="animalFilter">
+      <option value="">-- Toutes les catégories --</option>
+      <option value="terrestre">Terrestre</option>
+      <option value="marin">Marin</option>
+      <option value="volant">Volant</option>
+    </select>
+
+    <form id="animal_add_form" class="p-4 border rounded bg-light">
+      <div class="mb-3">
+        <label for="nameInput" class="form-label">Name</label>
+        <input type="text" id="nameInput" name="name" class="form-control" />
+      </div>
+
+      <div class="mb-3">
+        <label for="descriptionInput" class="form-label">Description</label>
+        <input
+          type="text"
+          id="descriptionInput"
+          name="description"
+          class="form-control"
+        />
+      </div>
+
+      <div class="mb-3">
+        <select id="categoryInput">
+          <option value="marin">Marin</option>
+          <option value="terrestre">Terrestre</option>
+          <option value="volant">Volant</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="imageInput" class="form-label">Image</label>
+        <input
+          type="text"
+          id="imageInput"
+          name="image"
+          class="form-control"
+          placeholder="https://exemple.com"
+        />
+      </div>
+
+      <div id="errors"></div>
+      <button type="submit" class="btn btn-primary">Envoyer</button>
+    </form>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
